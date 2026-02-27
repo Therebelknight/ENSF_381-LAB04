@@ -1,0 +1,55 @@
+<!DOCTYPE html>
+<html>
+   <head>
+      <title>Lab4 - Exercise 1</title>
+   </head>
+   <body>
+
+      <input type="text" id="textInput" placeholder="Type something here..."/>
+      <label id="textLabel"></label>
+      <button id="redButton" style="color:red;">Red</button>
+      <button id="blueButton" style="color:blue;">Blue</button>
+      <button id="greenButton" style="color:green;">Green</button>
+      <button id="orangeButton" style="color:orange;">Orange</button>
+      <button id="purpleButton" style="color:purple;">Purple</button>
+   </body>
+
+   <script type="text/javascript">
+      const input = document.getElementById('textInput');
+      const label= document.getElementById('textLabel');
+      const inputValue = input.value;
+
+      input.addEventListener('keydown', function(event){
+         if (event.key == 'Enter'){
+            label.textContent = inputValue; 
+         }
+      })
+
+      const redButton = document.getElementById('redButton');
+      const blueButton = document.getElementById('blueButton');
+      const greenButton = document.getElementById('greenButton');
+      const orangeButton = document.getElementById('orangeButton');
+      const purpleButton = document.getElementById('purpleButton');
+
+      redButton.addEventListener('click', () => {
+         label.style.color = 'red';
+      })
+
+      blueButton.addEventListener('click', () => {
+         label.style.color = 'blue';
+      })
+
+      greenButton.addEventListener('click', () => {
+         label.style.color = 'green';
+      })
+
+      orangeButton.addEventListener('click', () => {
+         label.style.color = 'orange';
+      })
+
+      purpleButton.addEventListener('click', () => {
+         label.style.color = 'purple';
+      })
+   </script>
+</html>
+
